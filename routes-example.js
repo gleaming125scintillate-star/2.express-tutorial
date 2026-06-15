@@ -30,6 +30,8 @@ app.get("/products", (req, res) => {
 // get single product
 app.get("/products/:productId", (req, res) => {
   const productId = parseInt(req.params.productId);
+  console.log(req.params);
+
   const products = [
     {
       id: 1,
@@ -56,7 +58,8 @@ app.get("/products/:productId", (req, res) => {
   }
 });
 
-const port = 3001;
+const port = 3002;
 app.listen(port, () => {
   console.log(`Server is now running at port ${port}`);
 });
+
